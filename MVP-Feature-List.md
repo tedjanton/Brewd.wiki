@@ -6,17 +6,17 @@
 ### 2. New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users cannot create/edit "check ins" without being logged in
+* Users cannot create/edit "sips" without being logged in
 
-### 3. Coffee Check-Ins/Reviews (CRUD)
-* Users can "check-in" a coffee that they are drinking and where they are drinking it (CREATE)
-    * When a user checks in a coffee, they can review (leave comment), give "star" rating, and add the coffee's location/venue
-* Users can view all their "check-ins" on their profile page (READ)
-* Users can change/edit their "checked-in" comment/rating (UPDATE)
-* Users can delete their "check-in" for a specific coffee (DELETE)
+### 3. Coffee Sips (CRUD)
+* Users can "sip" a coffee that they are drinking and where they are drinking it (CREATE)
+    * When a user sips a coffee, they can review (leave comment), give "star" rating, and add the coffee's location/venue
+* Users can view all their "sips" on their profile page (READ)
+* Users can change/edit their "sip" comment/rating (UPDATE)
+* Users can delete their "sip" for a specific coffee (DELETE)
 
-### 4. Review Feed
-* Users can view most recent "check-ins" on the home page feed
+### 4. Review Feeds
+* Users can view most recent "sips" on the home page feed
 * Users can view coffees that are "Top Rated" from a link in the nav bar
 * On a coffee's detail page, users can view all reviews for that coffee
 * Users can view all reviews of coffees on their profile page feed
@@ -25,7 +25,7 @@
 * Users have a dedicated profile page that displays:
     * Short bio
     * User details
-    * Feed of coffee "check-in" activity
+    * Feed of coffee "sip" activity
 
 ### 6. Production README
 * Brief explanation of what the app is and does
@@ -40,7 +40,7 @@
 ### 7. Bonus
 * Venues
     * view venue details and coffees that are available at that location
-* Badges 
+* Badges
 * Search
     * Search via location and coffee name
 * Friendships
