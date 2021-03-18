@@ -15,7 +15,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 * Should logging in use session-based or use token-based authentication?
     * We will use session based authentication for now
 
-### Acceptance Criteria
+### ### Acceptance Criteria
 * When I try to fill out the form with an invalid email or password combination and press Enter or press the "Login" button
     * Then at the bottom of the form, the user will be prompted a message explaining the error
 * When I try to fill out the form with a valid email and password and press Enter or press the "Login" button
@@ -123,7 +123,7 @@ As an authorized user, I want to be able to see all of my recent "sips" activity
     * Then I will be taken to the coffee's detail page
 
 ## Coffee Sips
-As an authorized user, I want to be able to add a coffee to my "sips" list, so that I can add a comment, rating, and/or location for that coffee
+As an authorized user, I want to be able to add a coffee to my "sips" list, so that I can add a comment, rating, and/or picture of my coffee's "sip"
 
 ### Questions
 * Are there any restrictions on which coffees users can sip on?
@@ -133,8 +133,9 @@ As an authorized user, I want to be able to add a coffee to my "sips" list, so t
 * How many sips are allowed per user?
     * For now, unlimited sips per user
 * How do I sip a coffee?
-    * From wherever a coffee shows, a user can click on the name and be directed to that coffee's detail page
+    * From wherever a coffee displays, a user can click on the name and be directed to that coffee's detail page
     * Then a user can click on the "sip coffee" button
+    * And a modal will appear with a form to fill out your review, select your rating, and upload a picture
 * How do I edit/delete one of my sips?
     * Wherever a user sees their "sip" (The Coffee House, Top Rated, My Profile, Coffee Detail Page), edit and delete buttons will be visible for them to click
 
@@ -144,3 +145,4 @@ As an authorized user, I want to be able to add a coffee to my "sips" list, so t
     * And be able to see my sip appear at the top of The Coffee House feed
 * When I edit/delete one of my sips
     * Then it will update accordingly across the site and in the database
+
