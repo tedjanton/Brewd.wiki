@@ -1,1 +1,1 @@
-![Brewd Database Schema]()
+![Brewd Database Schema](https://github.com/tedjanton/Brewd/blob/main/WikiDocs/database-schema.png)
