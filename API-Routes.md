@@ -1,0 +1,1 @@
+[API Routes](https://github.com/tedjanton/Brewd/blob/main/WikiDocs/api-routes.md)
