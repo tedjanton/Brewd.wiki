@@ -1,1 +1,1 @@
-[Frontend Routes]()
+[Frontend Routes](https://github.com/tedjanton/Brewd/blob/main/WikiDocs/frontend-routes.md)
